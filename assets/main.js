@@ -69,7 +69,7 @@
   }
 
   /* --- Scroll spy (active nav link) --- */
-  /* Nav anchors are rooted ("/#about") so they work from other pages too,
+  /* Nav anchors are rooted ("/#services") so they work from other pages too,
      so match on any href containing a hash and read the fragment from it.
      Off the homepage the target ids are absent and the spy stays idle. */
   var navAnchors = links ? links.querySelectorAll('a[href*="#"]') : [];
