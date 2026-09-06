@@ -1,12 +1,12 @@
-- name: neatline
-  url: https://danielefrisanco.github.io/neatline/
+- name: masen
+  url: https://danielefrisanco.github.io/masen/
   description: "A map maker that runs entirely in your browser. Pick a part of the world and a style, click the map to add pins, arrows and routes, and take it away as an SVG or a PNG — no account, no API key, and nothing sent anywhere. A map you make is a link you can send, and it reopens exactly as you left it. Also published on npm as a library, for generating the same maps from code."
   tech: [Maps, Cartography, SVG, TypeScript, Browser-only, npm]
   links:
     - text: "Try it in the browser →"
-      url: https://danielefrisanco.github.io/neatline/
+      url: https://danielefrisanco.github.io/masen/
     - text: "View on npm →"
-      url: https://www.npmjs.com/package/@neatline/map
+      url: https://www.npmjs.com/package/masen-map
 
 - name: data_redactor
   url: https://rubygems.org/gems/data_redactor
