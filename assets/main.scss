@@ -371,7 +371,11 @@ img { max-width: 100%; display: block; }
    Footer
    ============================================================ */
 .footer { padding: 32px 0; border-top: 1px solid var(--border); text-align: center; }
+.footer__inner { display: flex; flex-direction: column; align-items: center; gap: 16px; }
 .footer p { margin: 0; color: var(--text-soft); font-size: 0.88rem; }
+.footer__badge { display: inline-block; line-height: 0; border-radius: 4px; transition: transform 0.2s var(--ease), opacity 0.2s var(--ease); }
+.footer__badge img { display: block; width: 72px; height: auto; }
+.footer__badge:hover { transform: translateY(-2px); }
 
 /* ============================================================
    Reveal animation

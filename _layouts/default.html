@@ -37,7 +37,11 @@
   </main>
 
   <footer class="footer">
-    <div class="container">
+    <div class="container footer__inner">
+      {%- comment -%} exali liability insurance badge — policy valid until end of 2027; remove or renew after that. {%- endcomment -%}
+      <a href="https://www.exali.com/" class="footer__badge" target="_blank" rel="noopener noreferrer" title="Professional liability insured via exali">
+        <img src="{{ '/assets/images/exali-liability-insured.png' | relative_url }}" alt="exali — Liability Insured" width="72" height="80" loading="lazy">
+      </a>
       <p>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}</p>
     </div>
   </footer>
