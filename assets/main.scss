@@ -184,7 +184,7 @@ img { max-width: 100%; display: block; }
 /* ============================================================
    Hero
    ============================================================ */
-.hero { position: relative; overflow: hidden; padding: clamp(48px, 10vw, 96px) 0 clamp(40px, 7vw, 72px); }
+.hero { position: relative; overflow: hidden; padding: clamp(48px, 10vw, 96px) 0 clamp(20px, 3vw, 32px); }
 .hero__bg {
   position: absolute; inset: 0;
   background:
@@ -275,6 +275,7 @@ img { max-width: 100%; display: block; }
    Sections
    ============================================================ */
 .section { padding: clamp(48px, 8vw, 84px) 0; }
+#services { padding-top: clamp(24px, 4vw, 40px); } /* same background as the hero, so the paddings add up */
 .section--alt { background: var(--bg-alt); }
 .section__title {
   font-size: clamp(1.5rem, 3.5vw, 2rem);

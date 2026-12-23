@@ -1,3 +1,18 @@
+- company: inics.de
+  url: https://www.inics.de/
+  location: Germany
+  role: Technical Lead, AI Assistant Integration
+  period: October 2026 – ongoing
+  current: true
+  highlights:
+    - Leading the integration of a conversational AI assistant into the portfolio-management platform of a German fund manager. The assistant answers questions on live portfolio and research data with cited sources, and flags relevant changes in holdings every day.
+    - Defined the service API and data contracts between the assistant and the existing product.
+    - Drove architecture decisions (ADRs), requirement analysis and effort estimation with the customer's architects.
+    - "Delivered features end to end: chat UI, daily signals, MCP tooling, PostgreSQL storage, Kubernetes deployment."
+    - "Improved answer quality and reliability: consistent format, traceable sources, rule-based triggers."
+    - "Owned delivery: release branching, merge-request review, status reporting."
+  tech: [REST, OAuth2/OIDC (Keycloak), MCP, "LLM integration (Anthropic, OpenRouter)", InfluxDB, Playwright, GitLab CI/CD, Kubernetes, Helm, Terraform, OVHcloud]
+
 - company: inics.eu
   url: https://inics.eu
   secondary: puit.is
@@ -52,7 +67,7 @@
 - company: White Libra
   url: https://whitelibra.com
   location: Milan, Italy
-  role: Freelance Lead Developer
+  role: Lead Developer
   period: February 2022 – December 2024
   highlights:
     - Design and implementation of a Python backend service to process user data and recommend a list of projects, followed by a subsequent re-design to leverage OpenAI APIs, implementing the recommendation logic via embeddings and LLM models.
@@ -64,7 +79,7 @@
 - company: MyLime
   url: https://my-lime.com
   location: Cremona, Italy
-  role: Freelance Software Developer
+  role: Software Developer
   period: August 2021 – December 2021
   highlights:
     - API and security development.
