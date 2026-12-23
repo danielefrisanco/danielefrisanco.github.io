@@ -6,6 +6,24 @@ myself"** (get hired / freelance work) — I am the product. NO product/SaaS stu
 no pricing, no product features, no marketing testimonials. Focus = me, my
 experience, and clear "hire me / contact" CTAs.
 
+## Next up (added 2026-12-23)
+
+### Site
+- [ ] More dynamic visual while scrolling, but lightweight: no heavy JS, no libraries,
+      respect `prefers-reduced-motion`.
+- [ ] Show how many months I worked in each place, next to the period (`_data/experience.yml`).
+- [ ] "Go to top" arrow.
+- [ ] Rename the "Node.js" skill to "TypeScript / Node.js" (`_data/skills.yml`).
+- [ ] Add some AI work to the Services section (`_layouts/home.html`).
+- [ ] Maybe: bring the hero subtitle closer to my LinkedIn headline,
+      "Agentic Full-Stack & DevSecOps Engineer" (now "Full-stack Developer & DevSecOps Engineer").
+- [ ] Maybe: add an example image from masen to its project card (`_data/projects.yml`).
+
+### Outside the site
+- [ ] Update the CV PDF with the latest work, matching the site
+      (`assets/pdf/Daniele_Frisanco_CV.pdf`).
+- [ ] Update LinkedIn with the latest work (inics.de role).
+
 
 ## Decisions (locked in — can still change later)
 - **Theme:** Light + Dark with a toggle. Default to system preference (`prefers-color-scheme`),
